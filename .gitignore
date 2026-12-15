@@ -1,0 +1,13 @@
+*.der
+*.pem
+*.key
+*.p12
+*.pfx
+*.prg
+*.debug.xml
+.env*
+bin/
+gen/
+__pycache__/
+.vscode/
+.DS_Store

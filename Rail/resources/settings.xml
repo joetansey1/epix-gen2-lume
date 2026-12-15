@@ -1,0 +1,6 @@
+<settings><setting propertyKey="@Properties.Lighting" title="@Strings.LightingTitle">
+<settingConfig type="list">
+<listEntry value="0">@Strings.AutoMode</listEntry>
+<listEntry value="1">@Strings.DayMode</listEntry>
+<listEntry value="2">@Strings.NightMode</listEntry>
+</settingConfig></setting></settings>

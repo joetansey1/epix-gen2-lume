@@ -1,0 +1,12 @@
+<resources>
+<string id="AppName">Lawrence</string>
+<bitmap id="Icon" filename="icon.png"/>
+<bitmap id="Dial" filename="dial.png"/>
+<bitmap id="NightDial" filename="night.png" />
+<bitmap automaticPalette="false" packingFormat="png" id="HourLume" filename="hour.png" />
+<bitmap automaticPalette="false" packingFormat="png" id="MinuteLume" filename="minute.png" />
+<string id="LightingTitle">Dial lighting</string>
+<string id="AutoMode">Auto (night 19:00–06:59)</string>
+<string id="DayMode">Day</string>
+<string id="NightMode">Night</string>
+</resources>
